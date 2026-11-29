@@ -1,16 +1,16 @@
-## Hi there 👋
+### PTPAC webmedia — Desenvolvimento Web, E-commerce & Integrações
 
-<!--
-**PTPAC/PTPAC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mais de 20 anos a construir e otimizar plataformas web rápidas, seguras e ligadas à operação real das empresas, a partir de Lisboa.
 
-Here are some ideas to get you started:
+#### Foco Técnico
+- **WordPress & Performance:** Temas à medida, otimização de bases de dados (`wp_options` / autoload), caching, segurança e Core Web Vitals.
+- **E-commerce:** WooCommerce e Shopify (GraphQL, Shopify Functions) com pagamentos nacionais (MB Way, Multibanco).
+- **Integrações & Middleware:** Sincronização via API (REST / GraphQL) entre lojas online, ERPs (Alidata) e faturação (Moloni).
+- **Formação Online:** Instalação, arquitetura e manutenção técnica de Moodle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack Habitual
+`PHP` · `JavaScript (Vanilla)` · `HTML / Nested CSS` · `SQL` · `WordPress / WooCommerce` · `Shopify GraphQL` · `Moodle` · `Docker / DDEV`
+
+---
+
+Web: [ptpac.pt](https://ptpac.pt) · LinkedIn: [Paulo Piedade Rodrigues](https://www.linkedin.com/in/paulopiedaderodrigues/)
